@@ -15,6 +15,12 @@ formulaire.addEventListener("submit", function(event) {
         return;
     }
 
+    if (message.length < 10) {
+        feedback.textContent = "Votre message doit contenir au moins 10 caractères.";
+        feedback.style.color = "red";
+        return;
+    }
+
     feedback.textContent = "Votre message a été validé avec succès !";
     feedback.style.color = "green";
 
