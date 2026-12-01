@@ -114,3 +114,24 @@ nav ul li a[href="contact.html"] {
     }
 }
 
+/* Adaptation du formulaire aux téléphones */
+@media (max-width: 600px) {
+    .contact-container {
+        margin: 20px 12px;
+        padding: 20px 15px;
+    }
+
+    .contact-container h1 {
+        font-size: 24px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 16px;
+    }
+
+    .contact-container button {
+        padding: 12px;
+    }
+}
+
