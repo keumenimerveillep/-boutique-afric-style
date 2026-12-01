@@ -1,0 +1,17 @@
+.banniere {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #c8590a, #e8a317);
+  color: #fff;
+}
+.banniere p { font-size: 1.2rem; margin: 16px 0 24px; }
+.bouton {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #fff;
+  color: #c8590a;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.bouton:hover { background: #f3e3d0; }
