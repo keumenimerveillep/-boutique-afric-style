@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  margin: 0;
+}
+main { padding: 20px; }
+footer { text-align: center; padding: 16px; }
