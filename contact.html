@@ -1,14 +1,60 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - Boutique Afrique Style</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
-    <main>
-  <h1>Contact</h1>
-</main>
 
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="catalogue.html">Catalogue</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+        <h1>Contactez-nous</h1>
+        <p>Une question ? Nous sommes à votre écoute.</p>
+
+        <form id="contactForm">
+
+            <div class="form-group">
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom"
+                       placeholder="Votre nom">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="exemple@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message"
+                          placeholder="Écrivez votre message..."></textarea>
+            </div>
+
+            <button type="submit">Envoyer le message</button>
+
+            <p id="feedback" aria-live="polite"></p>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Boutique Afrique Style</p>
+    </footer>
+
+    <script src="js/contact.js"></script>
 </body>
 </html>
