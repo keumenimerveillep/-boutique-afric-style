@@ -21,3 +21,7 @@ https://keumenimerveillep.github.io/-boutique-afric-style/
  
 ## Retour d'expérience
 (à compléter à la fin du projet)
+
+## Lancer le projet en local
+git clone https://github.com/keumenimerveillep/-boutique-afric-style.git
+Puis ouvrir index.html dans un navigateur.
