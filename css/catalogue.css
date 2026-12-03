@@ -158,7 +158,7 @@
   cursor: not-allowed;
 }
 
-/* Messages (aucun produit / erreur) */
+/*dd Messages (aucun produit / erreur) */
 .statut {
   grid-column: 1 / -1;
   padding: 24px;
