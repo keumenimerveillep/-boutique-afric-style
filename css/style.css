@@ -1,13 +1,25 @@
+ { box-sizing: border-box; }
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+  color: #333;
+  background: #fffaf3;
 }
+header { background: #3b2412; }
 nav ul {
   list-style: none;
-  display: flex;
-  gap: 20px;
-  padding: 16px;
   margin: 0;
+  padding: 16px;
+  display: flex;
+  gap: 24px;
+  justify-content: center;
 }
-main { padding: 20px; }
-footer { text-align: center; padding: 16px; }
+nav a { color: #f3e3d0; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #e8a317; }
+main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+footer {
+  background: #3b2412;
+  color: #f3e3d0;
+  text-align: center;
+  padding: 16px;
+}
