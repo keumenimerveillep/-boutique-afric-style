@@ -1,13 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catalogue - Boutique Afrique Style</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catalogue Boutique Afrique Style : robes wax, boubous, sacs en raphia et accessoires inspirés d’Afrique.">
+  <title>Catalogue - Boutique Afrique Style</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalogue.css">
+  <script defer src="js/catalogue.js"></script>
 </head>
-<body>
-    <main>
-  <h1>Catalogue</h1>
-</main>
+<body class="page-catalogue">
+  <header>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="catalogue.html" aria-current="page">Catalogue</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+
+  <main>
+    <h1>Catalogue</h1>
+    <p class="catalogue-intro">Vêtements et accessoires inspirés des couleurs et des motifs d’Afrique.</p>
+    <p class="panier" aria-live="polite">Panier : <span id="compteur">0</span> article(s)</p>
+
+    <section class="grille" id="grille-produits" aria-label="Liste des produits"></section>
+    <noscript><p>Activez JavaScript pour afficher le catalogue.</p></noscript>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Boutique Afrique Style</p>
+  </footer>
 </body>
 </html>
