@@ -3,31 +3,123 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Boutique Afrique Style</title>
+  <meta name="description" content="Découvrez des vêtements et accessoires inspirés des couleurs, des étoffes et des styles africains chez Afrique Style.">
+  <title>Afrique Style — Mode inspirée d’Afrique</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/accueil.css">
 </head>
-<body>
-  <header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
+<body class="page-accueil">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a class="site-brand" href="index.html" aria-label="Afrique Style, accueil">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-copy">
+          <span class="brand-name">Afrique <strong>Style</strong></span>
+          <span class="brand-tagline">Mode &amp; culture</span>
+        </span>
+      </a>
+      <ul class="site-links">
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="catalogue.html">Catalogue</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
- 
-<main>
-  <section class="banniere">
-    <h1>Bienvenue chez Afrique Style</h1>
-    <p>Des vêtements et accessoires inspirés des couleurs et des motifs d'Afrique.</p>
-    <a class="bouton" href="catalogue.html">Voir le catalogue</a>
-  </section>
-</main>s
- 
-  <footer>
-    <p>&copy; 2026 Boutique Afrique Style</p>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> Une autre façon d’exprimer son style</p>
+        <h1 id="hero-title">Portez les couleurs <span>de l’Afrique.</span></h1>
+        <p class="hero-description">
+          Des vêtements et accessoires aux motifs expressifs, inspirés par la richesse des styles africains.
+        </p>
+        <div class="hero-actions">
+          <a class="button button--primary" href="catalogue.html">
+            Explorer le catalogue <span aria-hidden="true">→</span>
+          </a>
+          <a class="text-link" href="contact.html">Une question ? Contactez-nous</a>
+        </div>
+        <p class="hero-note">Des pièces qui racontent une histoire, à votre manière.</p>
+      </div>
+
+      <figure class="hero-visual">
+        <img src="img/robe-wax.jpg" alt="Femme portant une longue robe rouge et dorée à motifs africains" fetchpriority="high">
+        <figcaption>
+          <span class="visual-caption-mark" aria-hidden="true">✦</span>
+          <span><strong>Couleurs &amp; caractère</strong><small>L’inspiration au quotidien</small></span>
+        </figcaption>
+        <span class="hero-stamp" aria-hidden="true">AFRIQUE<br>STYLE</span>
+      </figure>
+    </section>
+
+    <section class="collections" aria-labelledby="collections-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">À découvrir</p>
+          <h2 id="collections-title">Un style, mille façons de le porter.</h2>
+        </div>
+        <p>Parcourez les vêtements et accessoires de la boutique pour trouver l’inspiration.</p>
+      </div>
+
+      <div class="collection-grid">
+        <article class="collection-card">
+          <a class="collection-image" href="catalogue.html" aria-label="Découvrir les vêtements">
+            <img src="img/boubou.jpg" alt="" loading="lazy">
+            <span class="collection-index" aria-hidden="true">01</span>
+          </a>
+          <div class="collection-card-copy">
+            <p class="collection-label">Les essentiels</p>
+            <h3>Vêtements &amp; étoffes</h3>
+            <a class="collection-link" href="catalogue.html">Voir les modèles <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="collection-card">
+          <a class="collection-image" href="catalogue.html" aria-label="Découvrir les sacs et accessoires">
+            <img src="img/sac-raphia.jpg" alt="" loading="lazy">
+            <span class="collection-index" aria-hidden="true">02</span>
+          </a>
+          <div class="collection-card-copy">
+            <p class="collection-label">Les détails qui comptent</p>
+            <h3>Sacs &amp; accessoires</h3>
+            <a class="collection-link" href="catalogue.html">Voir les accessoires <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="collection-card">
+          <a class="collection-image" href="catalogue.html" aria-label="Découvrir les chaussures">
+            <img src="img/sandales-cuir.jpg" alt="" loading="lazy">
+            <span class="collection-index" aria-hidden="true">03</span>
+          </a>
+          <div class="collection-card-copy">
+            <p class="collection-label">La touche finale</p>
+            <h3>Chaussures</h3>
+            <a class="collection-link" href="catalogue.html">Voir les chaussures <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="image-disclaimer">Les photos présentées sont illustratives.</p>
+    </section>
+
+    <section class="home-contact" aria-labelledby="home-contact-title">
+      <div>
+        <p class="eyebrow">À votre écoute</p>
+        <h2 id="home-contact-title">Une question sur le catalogue ?</h2>
+        <p>Écrivez-nous, nous serons heureux de vous lire.</p>
+      </div>
+      <a class="button button--light" href="contact.html">Nous contacter <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="index.html">Afrique Style</a>
+      <p>&copy; 2026 Boutique Afrique Style</p>
+      <a href="contact.html">Nous contacter</a>
+    </div>
   </footer>
 </body>
 </html>

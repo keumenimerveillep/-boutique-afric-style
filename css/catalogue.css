@@ -47,6 +47,11 @@
   color: var(--cat-brun-fonce);
   font-weight: 600;
 }
+#statut-panier {
+  color: #b00020;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
 
 /* Grille : 1 colonne mobile, 2 tablette, 3 desktop (6 cartes = 2 rangées pleines) */
 .grille {

@@ -10,9 +10,17 @@
   <script defer src="js/catalogue.js"></script>
 </head>
 <body class="page-catalogue">
-  <header>
-    <nav aria-label="Navigation principale">
-      <ul>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a class="site-brand" href="index.html" aria-label="Afrique Style, accueil">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-copy">
+          <span class="brand-name">Afrique <strong>Style</strong></span>
+          <span class="brand-tagline">Mode &amp; culture</span>
+        </span>
+      </a>
+      <ul class="site-links">
         <li><a href="index.html">Accueil</a></li>
         <li><a href="catalogue.html" aria-current="page">Nos produits</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -21,17 +29,24 @@
   </header>
   
 
-  <main>
+  <main id="contenu">
     <h1>Catalogue</h1>
     <p class="catalogue-intro">Vêtements et accessoires inspirés des couleurs et des motifs d’Afrique.</p>
-    <p class="panier" aria-live="polite">Panier : <span id="compteur">0</span> article(s)</p>
+    <p class="panier" aria-live="polite">
+      Panier : <span id="compteur">0</span> article(s)
+      <span id="statut-panier" role="status"></span>
+    </p>
 
     <section class="grille" id="grille-produits" aria-label="Liste des produits"></section>
     <noscript><p>Activez JavaScript pour afficher le catalogue.</p></noscript>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Boutique Afrique Style</p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="index.html">Afrique Style</a>
+      <p>&copy; 2026 Boutique Afrique Style</p>
+      <a href="contact.html">Nous contacter</a>
+    </div>
   </footer>
 </body>
 </html>

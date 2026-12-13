@@ -4,57 +4,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez l’équipe Afrique Style pour toute question sur la boutique et son catalogue.">
     <title>Contact - Boutique Afrique Style</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/contact.css">
 </head>
-<body>
+<body class="page-contact">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <header>
-        <nav>
-            <ul>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Navigation principale">
+            <a class="site-brand" href="index.html" aria-label="Afrique Style, accueil">
+                <span class="brand-mark" aria-hidden="true">AS</span>
+                <span class="brand-copy">
+                    <span class="brand-name">Afrique <strong>Style</strong></span>
+                    <span class="brand-tagline">Mode &amp; culture</span>
+                </span>
+            </a>
+            <ul class="site-links">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="catalogue.html">Catalogue</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="contact-container">
-        <h1>Contactez-nous</h1>
-        <p>Une question ? Nous sommes à votre écoute.</p>
+    <main id="contenu" class="contact-container">
+        <div class="contact-intro">
+            <p class="eyebrow">Contact</p>
+            <h1>Parlons de votre prochain coup de cœur.</h1>
+            <p>Une question sur la boutique ou le catalogue ? Envoyez-nous un message.</p>
+        </div>
 
-        <form id="contactForm">
+        <div class="contact-grid">
+            <aside class="contact-aside" aria-labelledby="contact-aside-title">
+                <div class="contact-aside-copy">
+                    <p class="contact-kicker">Afrique Style</p>
+                    <h2 id="contact-aside-title">Nous sommes à votre écoute.</h2>
+                    <p>Pour nous écrire directement, utilisez cette adresse :</p>
+                    <a class="contact-email" href="mailto:keumeni.merveillep@gmail.com">
+                        keumeni.merveillep@gmail.com
+                    </a>
+                </div>
+                <figure class="contact-visual">
+                    <img src="img/bonnet-africain.jpg" alt="Artisan travaillant sur des bonnets traditionnels entouré de modèles" loading="lazy">
+                    <figcaption>La mode comme expression de soi.</figcaption>
+                </figure>
+            </aside>
 
-            <div class="form-group">
-                <label for="nom">Nom complet</label>
-                <input type="text" id="nom" name="nom"
-                       placeholder="Votre nom">
-            </div>
+            <section class="contact-form-card" aria-labelledby="form-title">
+                <div class="form-heading">
+                    <h2 id="form-title">Envoyez-nous un message</h2>
+                    <p id="form-intro">Les champs marqués d’un astérisque sont obligatoires.</p>
+                </div>
 
-            <div class="form-group">
-                <label for="email">Adresse email</label>
-                <input type="email" id="email" name="email"
-                       placeholder="exemple@email.com">
-            </div>
+                <form id="contactForm" action="https://formsubmit.co/keumeni.merveillep@gmail.com"
+                      method="POST" aria-describedby="form-intro form-notice">
+                    <input type="hidden" name="_subject" value="Nouveau message - Boutique Afrique Style">
+                    <input type="hidden" name="_template" value="table">
+                    <input class="form-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
 
-            <div class="form-group">
-                <label for="message">Votre message</label>
-                <textarea id="message" name="message"
-                          placeholder="Écrivez votre message..."></textarea>
-            </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nom">Nom complet <span aria-hidden="true">*</span></label>
+                            <input type="text" id="nom" name="nom" placeholder="Ex. Amina Diallo"
+                                   autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse email <span aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="vous@exemple.com"
+                                   autocomplete="email" required>
+                        </div>
+                    </div>
 
-            <button type="submit">Envoyer le message</button>
+                    <div class="form-group">
+                        <label for="message">Votre message <span aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" placeholder="Comment pouvons-nous vous aider ?"
+                                  minlength="10" required></textarea>
+                        <span class="field-hint">10 caractères minimum.</span>
+                    </div>
 
-            <p id="feedback" aria-live="polite"></p>
-
-        </form>
+                    <button class="button button--primary form-submit" type="submit">
+                        Envoyer le message <span aria-hidden="true">→</span>
+                    </button>
+                    <p class="form-notice" id="form-notice">
+                        L’envoi est traité par FormSubmit. N’incluez pas d’informations sensibles.
+                    </p>
+                </form>
+            </section>
+        </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Boutique Afrique Style</p>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="footer-brand" href="index.html">Afrique Style</a>
+            <p>&copy; 2026 Boutique Afrique Style</p>
+            <a href="catalogue.html">Voir le catalogue</a>
+        </div>
     </footer>
-
-    <script src="js/contact.js"></script>
 </body>
 </html>

@@ -17,22 +17,22 @@ const CONFIG = {
 const PRODUITS = [
   { id: 1, nom: "Robe Wax", categorie: "Vêtements", prix: 25000,
     description: "Robe évasée en coton wax aux motifs graphiques, taille ajustée.",
-    image: null, recommande: true, enStock: true },
+    image: "img/robe-wax.jpg", recommande: true, enStock: true },
   { id: 2, nom: "Chemise Bogolan", categorie: "Vêtements", prix: 18000,
     description: "Chemise droite en tissu bogolan, motifs teints à la main.",
-    image: null, recommande: false, enStock: true },
+    image: "img/chemise-bogolan.jpg", recommande: false, enStock: true },
   { id: 3, nom: "Boubou", categorie: "Vêtements", prix: 35000,
     description: "Grand boubou brodé, ample et léger pour les grandes occasions.",
-    image: null, recommande: true, enStock: true },
+    image: "img/boubou.jpg", recommande: true, enStock: true },
   { id: 4, nom: "Sac en raphia", categorie: "Accessoires", prix: 12000,
     description: "Sac tressé en fibres de raphia, anses solides.",
-    image: null, recommande: true, enStock: true },
+    image: "img/sac-raphia.jpg", recommande: true, enStock: true },
   { id: 5, nom: "Sandales en cuir", categorie: "Chaussures", prix: 15000,
     description: "Sandales en cuir, semelle souple pour marcher toute la journée.",
-    image: null, recommande: false, enStock: true },
+    image: "img/sandales-cuir.jpg", recommande: false, enStock: true },
   { id: 6, nom: "Bonnet africain", categorie: "Accessoires", prix: 6000,
     description: "Bonnet en tissu aux motifs africains, doublé coton.",
-    image: null, recommande: false, enStock: true }
+    image: "img/bonnet-africain.jpg", recommande: false, enStock: true }
 ];
 
 /* ── 3. RENDU ─────────────────────────────────────────────────────── */
@@ -137,12 +137,51 @@ function afficherCatalogue(conteneur, produits) {
 function initialiserPanier(conteneur) {
   const compteur = document.getElementById("compteur");
   if (!compteur) { return; }
+  const statut = document.getElementById("statut-panier");
+  const cleStockage = "afrique-style-panier";
   let total = 0;
+
+  try {
+    const valeurStockee = localStorage.getItem(cleStockage);
+    if (valeurStockee !== null) {
+      const nombreStocke = Number(valeurStockee);
+      if (!/^(0|[1-9]\d*)$/.test(valeurStockee) ||
+          !Number.isSafeInteger(nombreStocke) || nombreStocke < 0) {
+        console.error("Panier : nombre d’articles enregistré invalide.");
+        localStorage.removeItem(cleStockage);
+        if (statut) {
+          statut.textContent = " Le panier enregistré était invalide et a été réinitialisé.";
+        }
+      } else {
+        total = nombreStocke;
+      }
+    }
+  } catch (erreur) {
+    console.error("Panier : lecture du stockage impossible.", erreur);
+    if (statut) {
+      statut.textContent = " La sauvegarde du panier n’est pas disponible dans ce navigateur.";
+    }
+  }
+  compteur.textContent = total;
+
   conteneur.addEventListener("click", function (evenement) {   // délégation : un seul écouteur
     const bouton = evenement.target.closest(".ajouter");
     if (!bouton || bouton.disabled) { return; }
+    if (total >= Number.MAX_SAFE_INTEGER) {
+      console.error("Panier : nombre maximal d’articles atteint.");
+      if (statut) { statut.textContent = " Le panier a atteint sa limite."; }
+      return;
+    }
     total += 1;
     compteur.textContent = total;
+    try {
+      localStorage.setItem(cleStockage, String(total));
+    } catch (erreur) {
+      console.error("Panier : sauvegarde impossible.", erreur);
+      if (statut) {
+        statut.textContent = " La sauvegarde du panier a échoué.";
+      }
+    }
   });
 }
 
